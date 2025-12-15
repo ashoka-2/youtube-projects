@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+html{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root{
+    --bg-color: black;
+    --bg-task-color: rgb(0, 0, 0);
+    --primary-text-color:white;
+    --bg-btn-color:rgba(99, 99, 99, 0.663);
+    --border-primary-color:white;
+    --red-color:#ed0c0cf0;
+    --red-color-bg:#ff282851;
+
+
+    --nav-padding:15px 30px;
+    --section-padding:15px 30px;
+    --padding-s:5px;
+    --padding-m:10px;
+    --padding-l:15px;
+    --padding-xl:20px;
+    --padding-xxl:30px;
+
+
+    --radius-s:5px;
+    --radius-m:10px;
+    --radius-l:20px;
+    --radius-circle:50% ;
+
+}
+
+
+body{
+    background-color: var(--bg-color);
+    color: var(--primary-text-color);
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+nav{
+    padding: var(--nav-padding);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+nav button{
+    outline: none;
+    border: 1px solid var(--border-primary-color);
+    background-color: var(--bg-btn-color);
+    color: var(--primary-text-color);
+    padding: var(--padding-m) var(--padding-l);
+    border-radius: var(--radius-l);
+    cursor: pointer;
+}
+
+
+
+.board{
+    padding: var(--section-padding);
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    gap: var(--padding-l);
+}
+
+
+
+.task-column{
+    background-color:var(--bg-btn-color) ;
+    flex-grow: 1;
+    padding: var(--padding-m) var(--padding-l);
+    border-radius: var(--radius-l);
+    display: flex;
+    flex-direction: column;
+    gap: var(--padding-l);
+    transition: transform ease 0.7s;
+}
+
+.hover_over{
+    border: 2px dashed var(--primary-text-color);
+    transform: scale(1.04);
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+
+.task{
+    background-color: var(--bg-task-color);
+    padding: var(--padding-l);
+    border-radius: var(--radius-l);
+    display: flex;
+    flex-direction: column;
+    gap: var(--padding-s);
+    cursor: grab;
+}
+
+.task button{
+    color: var(--red-color);
+    background-color: var(--red-color-bg);
+    outline: none;
+    border: 1px solid var(--red-color);
+    padding: var(--padding-s) var(--padding-l);
+    border-radius: var(--radius-l);
+    align-self: flex-end;
+
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
