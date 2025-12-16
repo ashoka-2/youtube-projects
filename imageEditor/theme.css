@@ -1,0 +1,54 @@
+:root{
+
+
+    --bg-color-primary: rgb(32, 32, 32);
+    --bg-color-secondary:rgb(238, 238, 238);
+    --bg-active-color: rgba(189, 189, 189, 0.816);
+
+
+    --card-bg-color:grey ;
+    --danger-color: red;
+    --bg-btn-color: lightgrey;
+
+
+    --text-primary-color:rgb(247, 247, 247);
+    --text-secondary-color:black;
+    --text-tertiary-color:rgba(73, 73, 73, 0.848);
+    --text-active-color: rgb(29, 29, 29);
+
+
+    --padding-s: 0.5rem;
+    --padding-m: 1rem;
+    --padding-l: 1.5rem;
+    --padding-xl: 2rem;
+    --padding-xxl: 3rem;
+
+    --margin-s: 0.5rem;
+    --margin-m: 1rem;
+    --margin-l: 1.5rem;
+    --margin-xl: 2rem;
+    --margin-xxl: 3rem;
+
+    --gutter-s: 0.5rem;
+    --gutter-m: 1rem;
+    --gutter-l: 1.5rem;
+    --gutter-xl: 2rem;
+    --gutter-xxl: 3rem;
+
+
+
+    --font-size-s: 0.5rem;
+    --font-size-m: 1rem;
+    --font-size-l: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 3rem;
+
+
+
+    --border-radius-s: 0.2rem;
+    --border-radius-m: 0.5rem;
+    --border-radius-l: 1rem;
+    --border-radius-xl: 1.5rem;
+    --border-radius-xxl: 2rem;
+
+}

@@ -11,7 +11,7 @@
     <main>
         <nav>
             <div class="left">Kandan Board</div>
-            <div class="right"><button>Add New Task</button></div>
+            <div class="right"><button id="toggle_modal">Add New Task</button></div>
         </nav>
 
 
@@ -22,11 +22,7 @@
                     <div class="right">Count</div>
                 </div>
 
-                <div draggable="true" class="task">
-                    <h2>Task 1</h2>
-                    <p>Lorem ipsum dolor sit amet.</p>
-                    <button>Delete</button>
-                </div>
+               
 
 
             </div>
@@ -45,6 +41,17 @@
 
         </section>
     </main>
+
+    <div class="modal add_new_task">
+        <div class="bg"></div>
+
+        <div class="center">
+
+            <input type="text" id="task_title_input" placeholder="Task Title">
+            <textarea id="task_description_input"  placeholder="Task Description"></textarea>
+            <button class="add_new_task" id="add_task_btn">Add Task</button>
+        </div>
+    </div>
 
 
 

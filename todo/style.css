@@ -14,7 +14,7 @@ html{
 
 :root{
     --bg-color: black;
-    --bg-task-color: rgb(0, 0, 0);
+    --bg-task-color: rgba(0, 0, 0, 0.877);
     --primary-text-color:white;
     --bg-btn-color:rgba(99, 99, 99, 0.663);
     --border-primary-color:white;
@@ -58,6 +58,8 @@ nav{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    position: sticky;
+    top: 0;
 }
 
 
@@ -86,6 +88,7 @@ nav button{
 .task-column{
     background-color:var(--bg-btn-color) ;
     flex-grow: 1;
+    width: 100%;
     padding: var(--padding-m) var(--padding-l);
     border-radius: var(--radius-l);
     display: flex;
@@ -130,9 +133,61 @@ nav button{
 
 
 
+.modal{
+   position: fixed;
+   top: 0;
+   left: 0;
+   height: 100vh;
+   width: 100vw;
+   display: none;
+   align-items: center;
+   justify-content: center;
+}
 
+.modal.active{
+    display: flex;
+}
 
+.bg{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(63, 63, 63, 0.453);
+    backdrop-filter: blur(5px);
+}
 
+.center{
+    background-color: var(--bg-btn-color);
 
+       display: flex;
+    flex-direction: column;
+    gap: var(--padding-m);
+    z-index: 10;
+    padding: var(--padding-l);
+    border-radius: var(--radius-l);
+   
+
+}
+
+.modal input,textarea{
+
+    background-color: var(--bg-task-color);
+    border: none;
+    outline: none;
+    color: var(--primary-text-color);
+    padding: var(--padding-l);
+    border-radius: var(--radius-m);
+}
+
+#add_task_btn{
+    background-color: var(--bg-task-color);
+    border: none;
+    outline: none;
+    color: var(--primary-text-color);
+    padding: var(--padding-l);
+    border-radius: var(--radius-m);
+    width: fit-content;
+    align-self: center;
+}
 
 
